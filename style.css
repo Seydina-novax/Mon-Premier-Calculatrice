@@ -1,0 +1,22 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    background-image : url("back.avif");
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+header{
+    display: flex;
+    justify-content: center;
+    color: blanchedalmond;
+}
+main {
+    min-height: 100vh;
+    display: inline;
+    
+}
+p {
+    color: violet ;
+}
